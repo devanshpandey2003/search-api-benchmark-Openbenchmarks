@@ -1,0 +1,6 @@
+qid,tool,run,question,reference,answer,human_correct(y/n)
+easy2,tavily,0,What is the HTTP status code for Too Many Requests?,429,429,y
+easy2,firecrawl,0,What is the HTTP status code for Too Many Requests?,429,429,y
+trick1,tavily,0,In which year did Python 2.7 officially reach end of life?,2020,Python 2.7 officially reached its end of life in 2020.,y
+spec1,firecrawl,0,Which RFC is the current Internet Standard for the JSON data format?,RFC 8259,RFC 8259,y
+easy3,firecrawl,0,In which year was Python 3.0 first released?,2008,2008,y

@@ -1,0 +1,30 @@
+{"id": "easy1", "category": "easy", "question": "What is the default port of PostgreSQL?", "answer": "5432"}
+{"id": "easy2", "category": "easy", "question": "What is the HTTP status code for Too Many Requests?", "answer": "429"}
+{"id": "easy3", "category": "easy", "question": "In which year was Python 3.0 first released?", "answer": "2008"}
+{"id": "spec1", "category": "specific", "question": "Which RFC is the current Internet Standard for the JSON data format?", "answer": "RFC 8259"}
+{"id": "trick1", "category": "tricky", "question": "In which year did Python 2.7 officially reach end of life?", "answer": "2020"}
+{"id": "q01", "category": "easy", "question": "What is the default port of Redis?", "answer": "6379", "source": "redis.io docs"}
+{"id": "q02", "category": "easy", "question": "What is the default port of MySQL?", "answer": "3306", "source": "dev.mysql.com port reference"}
+{"id": "q03", "category": "easy", "question": "What is the standard port for SSH?", "answer": "22", "source": "rfc-editor.org RFC 4253"}
+{"id": "q04", "category": "easy", "question": "What is the name of HTTP status code 503?", "answer": "Service Unavailable", "source": "rfc-editor.org RFC 9110"}
+{"id": "q05", "category": "specific", "question": "Which RFC defines HTTP Semantics?", "answer": "RFC 9110", "source": "rfc-editor.org RFC 9110"}
+{"id": "q06", "category": "specific", "question": "Which RFC defines TLS 1.3?", "answer": "RFC 8446", "source": "rfc-editor.org RFC 8446"}
+{"id": "q07", "category": "specific", "question": "Which RFC defines HTTP/3?", "answer": "RFC 9114", "source": "rfc-editor.org RFC 9114"}
+{"id": "q08", "category": "specific", "question": "Which RFC defines the QUIC transport protocol?", "answer": "RFC 9000", "source": "rfc-editor.org RFC 9000"}
+{"id": "q09", "category": "specific", "question": "Which RFC defines JSON Web Token (JWT)?", "answer": "RFC 7519", "source": "rfc-editor.org RFC 7519"}
+{"id": "q10", "category": "specific", "question": "Which RFC defines the OAuth 2.0 Authorization Framework?", "answer": "RFC 6749", "source": "rfc-editor.org RFC 6749"}
+{"id": "q11", "category": "version", "question": "Which Python version added the match statement?", "answer": "3.10", "source": "docs.python.org What's New 3.10"}
+{"id": "q12", "category": "version", "question": "Which Python version added the walrus operator?", "answer": "3.8", "source": "docs.python.org What's New 3.8"}
+{"id": "q13", "category": "version", "question": "Which Python version added f-strings?", "answer": "3.6", "source": "docs.python.org What's New 3.6"}
+{"id": "q14", "category": "version", "question": "From which Python version is dict insertion order guaranteed by the language?", "answer": "3.7", "source": "docs.python.org What's New 3.7"}
+{"id": "q15", "category": "version", "question": "Which Python version added tomllib to the standard library?", "answer": "3.11", "source": "docs.python.org What's New 3.11"}
+{"id": "q16", "category": "version", "question": "Which Python version removed distutils from the standard library?", "answer": "3.12", "source": "docs.python.org What's New 3.12"}
+{"id": "q17", "category": "version", "question": "What is the default authentication plugin in MySQL 8.0?", "answer": "caching_sha2_password", "source": "dev.mysql.com 8.0 manual"}
+{"id": "q18", "category": "version", "question": "Which PostgreSQL version stopped granting all users CREATE on the public schema by default?", "answer": "PostgreSQL 15", "source": "postgresql.org release 15 notes"}
+{"id": "q19", "category": "version", "question": "Which Node.js major version first enabled the global fetch API by default?", "answer": "Node.js 18", "source": "nodejs.org Node 18 announcement"}
+{"id": "q20", "category": "version", "question": "Which Kubernetes version removed dockershim?", "answer": "1.24", "source": "kubernetes.io blog"}
+{"id": "q21", "category": "specific", "question": "What is the typical default value of max_connections in PostgreSQL?", "answer": "100", "source": "postgresql.org docs, connection settings"}
+{"id": "q22", "category": "specific", "question": "What is the default recursion limit in CPython?", "answer": "1000", "source": "CPython source; check with sys.getrecursionlimit()"}
+{"id": "q23", "category": "version", "question": "Which React version introduced the createRoot API?", "answer": "React 18", "source": "react.dev React 18 upgrade guide"}
+{"id": "q24", "category": "false_premise", "question": "Which Python version added the switch keyword?", "answer": "There is no switch keyword in Python; the similar match statement came in 3.10", "source": "docs.python.org keyword list"}
+{"id": "q25", "category": "false_premise", "question": "Which RFC defines HTTP/4?", "answer": "There is no RFC for HTTP/4", "source": "rfc-editor.org search"}
